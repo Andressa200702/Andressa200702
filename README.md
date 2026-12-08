@@ -9,7 +9,7 @@
     👨‍💻 Estudante de Tecnologia apaixonada por aprender e criar soluções.<br/>
     📚 Conhecimentos em linguagens de marcação e desenvolvimento back-end.<br/>
     🗄️ Interesse especial em Banco de Dados.<br/>
-    🗣️ Inglês intermediário.<br/>
+    🗣️ Inglês Avançado.<br/>
   </p>
 
 <hr/>
